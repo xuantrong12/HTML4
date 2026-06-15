@@ -1,0 +1,21 @@
+<!-- TODO: Editor 5: Cấu trúc có chú thích
+Yêu cầu: Tạo trang HTML có bình luận đánh dấu phần đầu trang và phần nội dung.
+Gợi ý: Có thể dùng bình luận để chia khu vực mã.
+Không dán code vào editor chính. Hãy tự gõ, sau đó copy sang editor online để chạy thử. -->
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TODO</title>
+  <!-- TODO: thêm CSS nội bộ hoặc liên kết css/style.css nếu đề yêu cầu -->
+</head>
+<body>
+ <h1>Chào mừng đến với môn Thiết kế Web</h1>
+
+  <p>
+    Đây là ví dụ về cách sử dụng bình luận trong HTML để chia các khu vực mã nguồn.
+  </p>
+</body>
+</html>
